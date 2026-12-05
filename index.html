@@ -44,7 +44,7 @@ font-size:13px}.srow:last-child{border-bottom:0}.srow span:last-child{font-weigh
 padding:14px 20px;border-bottom:1px solid var(--line)}.controls input,.controls select{color:var(--text);background:var(--bg);
 border:1px solid var(--line);border-radius:10px;padding:9px 11px}.controls input{flex:1 1 280px;min-width:180px}
 .pubs{padding:0 20px 6px}.pub{display:grid;grid-template-columns:1fr auto;gap:18px;padding:19px 0;border-bottom:1px solid var(--line)}
-.pub:last-child{border-bottom:0}.ptitle{font-weight:770;font-size:15px;letter-spacing:-.012em}.pmeta{font-size:12px;color:var(--muted);margin-top:4px}
+.pub:last-child{border-bottom:0}.ptitle{font-weight:770;font-size:15px;letter-spacing:-.012em}.pauthors{font-size:12.5px;color:var(--text);margin-top:5px;line-height:1.45}.pauthors strong{font-weight:800}.pmeta{font-size:12px;color:var(--muted);margin-top:4px}
 .actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.mini{border:1px solid var(--line);background:var(--panel2);color:var(--text);
 border-radius:8px;padding:6px 9px;font-size:11px;font-weight:730;cursor:pointer}.count{text-align:right;min-width:112px}.count b{display:block;font-size:25px;
 line-height:1;letter-spacing:-.03em}.count span{font-size:10px;color:var(--muted)}.badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px;align-items:center}.sourceLabel{font-size:10px;color:var(--muted);font-weight:700;margin-right:2px}
@@ -369,10 +369,16 @@ footer{margin-top:26px;color:var(--muted);font-size:11px;padding:0 4px}
       ${c.doi?`<div class="actions"><a class="mini" href="https://doi.org/${esc(c.doi)}" target="_blank" rel="noreferrer">DOI</a></div>`:""}
     </div>`).join(""):'<div class="empty">No citing works yet.</div>';
   }
+  function renderAuthors(authors){
+    return (authors||[]).map(a=>{
+      const safe=esc(a);
+      return a==="Jin Sik Kim"?`<strong>${safe}</strong>`:safe;
+    }).join(", ");
+  }
   function apply(){
     const q=$("search").value.trim().toLowerCase(),sort=$("sort").value,type=$("typeFilter").value;
     visible=(model.publications||[]).filter(p=>{
-      const hay=[p.title,p.venue,...(p.aliases||[])].join(" ").toLowerCase();
+      const hay=[p.title,p.venue,...(p.authors||[]),...(p.aliases||[])].join(" ").toLowerCase();
       return (!q||hay.includes(q))&&(type==="all"||p.category===type);
     });
     visible.sort((a,b)=>{
@@ -390,6 +396,7 @@ footer{margin-top:26px;color:var(--muted);font-size:11px;padding:0 4px}
       return`<article class="pub"><div>
         ${p.category?`<span class="typeBadge">${esc(p.category)}</span>`:""}
         <div class="ptitle">${esc(p.title)}</div>
+        ${(p.authors||[]).length?`<div class="pauthors">${renderAuthors(p.authors)}</div>`:""}
         <div class="pmeta">${esc(p.venue||"")} · ${esc(p.year||"n.d.")}</div>
         ${aliases.length?`<div class="alias">Alternate title: ${aliases.map(esc).join(" · ")}</div>`:""}
         <div class="badges">${ss.length?`<span class="sourceLabel">Citation sources:</span>`:""}${ss.map(s=>badge(s,p.title,"")).join("")}</div>
