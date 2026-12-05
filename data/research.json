@@ -1,6 +1,6 @@
 {
   "setup_required": false,
-  "updated_at": "2026-12-05T03:34:56.324895+00:00",
+  "updated_at": "2026-12-05T03:58:58.200141+00:00",
   "researcher": {
     "name": "Jin Sik Kim",
     "title": "Assistant Professor of Management Science & Information Systems",
@@ -19,7 +19,7 @@
   "metrics": {
     "verified_publications": 11,
     "unique_citing_works": 19,
-    "citation_links": 20,
+    "citation_links": 19,
     "curated_h_index": 3,
     "curated_i10_index": 0
   },
@@ -41,7 +41,7 @@
     },
     {
       "year": 2026,
-      "citations": 8
+      "citations": 7
     }
   ],
   "publications": [
@@ -115,7 +115,7 @@
           "doi": "10.63544/jbii.v5i10.254",
           "year": 2026,
           "authors": [
-            "H. Butt",
+            "Humna Hamad Butt",
             "Maha Gul",
             "Umme Rehma",
             "Rukhba Ather Zia",
@@ -123,13 +123,15 @@
           ],
           "venue": "Journal of Business Insight and Innovation",
           "sources": [
+            "Google Scholar",
             "Semantic Scholar"
           ],
           "source_urls": {
+            "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG=",
             "Semantic Scholar": "https://www.semanticscholar.org/paper/6e58634a91fbab33c31412f031e1cc3539276e0c"
           },
-          "manual_verified": false,
-          "record_count_before_merge": 1,
+          "manual_verified": true,
+          "record_count_before_merge": 2,
           "target_key": "lee-shin-kim-lee-hicss-2025-minitrack",
           "relation_key": "lee-shin-kim-lee-hicss-2025-minitrack||doi:10.63544/jbii.v5i10.254"
         },
@@ -257,7 +259,7 @@
       "category": "Conference Paper",
       "s2_id": "",
       "enabled": true,
-      "curated_citation_count": 4,
+      "curated_citation_count": 3,
       "citations": [
         {
           "title": "Humana, boneca ou ciborgue? Humana, apesar de tudo: Criação musical-artística nos limites da pós-humanidade e do feminismo maquínico",
@@ -277,29 +279,6 @@
           "record_count_before_merge": 1,
           "target_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
           "relation_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer||doi:10.29073/naus.v9i2.1271"
-        },
-        {
-          "title": "Do Virtual Faces Lead To Real Purchases? Investigating AI Anthropomorphism & its Impact on Purchase Intention",
-          "doi": "10.63544/jbii.v5i10.254",
-          "year": 2026,
-          "authors": [
-            "Humna Hamad Butt",
-            "Maha Gul",
-            "Umme Rehma",
-            "Rukhba Ather Zia",
-            "Asma Nisar"
-          ],
-          "venue": "Journal of Business Insight and Innovation",
-          "sources": [
-            "Google Scholar"
-          ],
-          "source_urls": {
-            "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG="
-          },
-          "manual_verified": true,
-          "record_count_before_merge": 1,
-          "target_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
-          "relation_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer||doi:10.63544/jbii.v5i10.254"
         },
         {
           "title": "Sentiment Analysis of Fans Toward Brand Merchandise Releases Using Support Vector Machine (SVM)",
@@ -784,7 +763,7 @@
       "doi": "10.63544/jbii.v5i10.254",
       "year": 2026,
       "authors": [
-        "H. Butt",
+        "Humna Hamad Butt",
         "Maha Gul",
         "Umme Rehma",
         "Rukhba Ather Zia",
@@ -792,20 +771,18 @@
       ],
       "venue": "Journal of Business Insight and Innovation",
       "source_urls": {
-        "Semantic Scholar": "https://www.semanticscholar.org/paper/6e58634a91fbab33c31412f031e1cc3539276e0c",
-        "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG="
+        "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG=",
+        "Semantic Scholar": "https://www.semanticscholar.org/paper/6e58634a91fbab33c31412f031e1cc3539276e0c"
       },
       "sources": [
         "Google Scholar",
         "Semantic Scholar"
       ],
       "cites": [
-        "lee-shin-kim-lee-hicss-2025-minitrack",
-        "shin-kim-kim-lee-yun-hicss-2025-ai-singer"
+        "lee-shin-kim-lee-hicss-2025-minitrack"
       ],
       "cites_titles": [
-        "Introduction to the Minitrack on Engaging Artificial Intelligence and Digital Humans in the Entertainment Industry",
-        "What Do You Feel about an AI Singer Created by Generative AI? Exploring Sentiment about an AI Singer from a Dual Realism Perspective"
+        "Introduction to the Minitrack on Engaging Artificial Intelligence and Digital Humans in the Entertainment Industry"
       ]
     },
     {
