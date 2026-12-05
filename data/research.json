@@ -1,6 +1,6 @@
 {
   "setup_required": false,
-  "updated_at": "2026-12-05T04:56:22.300960+00:00",
+  "updated_at": "2026-12-05T05:20:17.814849+00:00",
   "researcher": {
     "name": "Jin Sik Kim",
     "title": "Assistant Professor of Management Science & Information Systems",
@@ -18,8 +18,8 @@
   },
   "metrics": {
     "verified_publications": 12,
-    "unique_citing_works": 20,
-    "citation_links": 20,
+    "unique_citing_works": 19,
+    "citation_links": 19,
     "curated_h_index": 3,
     "curated_i10_index": 0
   },
@@ -29,7 +29,7 @@
     "OpenCitations": 4,
     "Other manual": 1,
     "ResearchGate": 10,
-    "Semantic Scholar": 5
+    "Semantic Scholar": 2
   },
   "citations_by_year": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "year": 2025,
-      "citations": 11
+      "citations": 10
     },
     {
       "year": 2026,
@@ -526,7 +526,7 @@
       "category": "Journal Article",
       "s2_id": "",
       "enabled": true,
-      "curated_citation_count": 6,
+      "curated_citation_count": 5,
       "citations": [
         {
           "title": "Science under sanctions: The impact of the entity list on Chinese academic research",
@@ -540,15 +540,13 @@
           ],
           "venue": "Research Policy",
           "sources": [
-            "Google Scholar",
-            "Semantic Scholar"
+            "Google Scholar"
           ],
           "source_urls": {
-            "Google Scholar": "https://scholar.google.com/scholar?q=Science+under+sanctions%3A+The+impact+of+the+entity+list+on+Chinese+academic+research",
-            "Semantic Scholar": "https://www.semanticscholar.org/paper/a5ee96f39bfb657917a9a3a97365c6582888817c"
+            "Google Scholar": "https://scholar.google.com/scholar?q=Science+under+sanctions%3A+The+impact+of+the+entity+list+on+Chinese+academic+research"
           },
           "manual_verified": true,
-          "record_count_before_merge": 2,
+          "record_count_before_merge": 1,
           "target_key": "kim-yeo-jain-2024",
           "relation_key": "kim-yeo-jain-2024||doi:10.1016/j.respol.2026.105584"
         },
@@ -606,17 +604,15 @@
           "sources": [
             "Google Scholar",
             "OpenCitations",
-            "ResearchGate",
-            "Semantic Scholar"
+            "ResearchGate"
           ],
           "source_urls": {
             "Google Scholar": "https://scholar.google.com/scholar?q=The+Impact+of+Artificial+Intelligence+on+the+Transformation+of+Organizations%3A+Effects+on+Innovation%2C+Knowledge+Transfer+and+Global+Competitiveness",
             "ResearchGate": "https://www.researchgate.net/publication/394275135_The_Impact_of_Artificial_Intelligence_on_the_Transformation_of_Organizations_Effects_on_Innovation_Knowledge_Transfer_and_Global_Competitiveness",
-            "Semantic Scholar": "https://www.semanticscholar.org/paper/57434b492321ed7688a5ad5625e77d9b531ba487",
             "OpenCitations": "https://doi.org/10.2478/picbe-2025-0343"
           },
           "manual_verified": true,
-          "record_count_before_merge": 4,
+          "record_count_before_merge": 3,
           "target_key": "kim-yeo-jain-2024",
           "relation_key": "kim-yeo-jain-2024||doi:10.2478/picbe-2025-0343"
         },
@@ -643,25 +639,6 @@
           "record_count_before_merge": 3,
           "target_key": "kim-yeo-jain-2024",
           "relation_key": "kim-yeo-jain-2024||doi:10.1007/978-3-032-03127-3_9"
-        },
-        {
-          "title": "AI-Augmented Knowledge Creation and Sustainable Innovation: Exploring Green Transformation, Integration, Stakeholders, and Ecosystems",
-          "doi": "10.24191/jikm.v15i2.6740",
-          "year": 2025,
-          "authors": [
-            "Abdul Qadeer"
-          ],
-          "venue": "Journal of Information & Knowledge Management",
-          "sources": [
-            "Semantic Scholar"
-          ],
-          "source_urls": {
-            "Semantic Scholar": "https://www.semanticscholar.org/paper/4ad687cf58e8ed9df64d8a5e82c0ec061b817a36"
-          },
-          "manual_verified": false,
-          "record_count_before_merge": 1,
-          "target_key": "kim-yeo-jain-2024",
-          "relation_key": "kim-yeo-jain-2024||doi:10.24191/jikm.v15i2.6740"
         }
       ]
     },
@@ -809,12 +786,10 @@
       ],
       "venue": "Research Policy",
       "source_urls": {
-        "Google Scholar": "https://scholar.google.com/scholar?q=Science+under+sanctions%3A+The+impact+of+the+entity+list+on+Chinese+academic+research",
-        "Semantic Scholar": "https://www.semanticscholar.org/paper/a5ee96f39bfb657917a9a3a97365c6582888817c"
+        "Google Scholar": "https://scholar.google.com/scholar?q=Science+under+sanctions%3A+The+impact+of+the+entity+list+on+Chinese+academic+research"
       },
       "sources": [
-        "Google Scholar",
-        "Semantic Scholar"
+        "Google Scholar"
       ],
       "cites": [
         "kim-yeo-jain-2024"
@@ -1025,14 +1000,12 @@
       "source_urls": {
         "Google Scholar": "https://scholar.google.com/scholar?q=The+Impact+of+Artificial+Intelligence+on+the+Transformation+of+Organizations%3A+Effects+on+Innovation%2C+Knowledge+Transfer+and+Global+Competitiveness",
         "ResearchGate": "https://www.researchgate.net/publication/394275135_The_Impact_of_Artificial_Intelligence_on_the_Transformation_of_Organizations_Effects_on_Innovation_Knowledge_Transfer_and_Global_Competitiveness",
-        "Semantic Scholar": "https://www.semanticscholar.org/paper/57434b492321ed7688a5ad5625e77d9b531ba487",
         "OpenCitations": "https://doi.org/10.2478/picbe-2025-0343"
       },
       "sources": [
         "Google Scholar",
         "OpenCitations",
-        "ResearchGate",
-        "Semantic Scholar"
+        "ResearchGate"
       ],
       "cites": [
         "kim-yeo-jain-2024"
@@ -1169,27 +1142,6 @@
       ]
     },
     {
-      "title": "AI-Augmented Knowledge Creation and Sustainable Innovation: Exploring Green Transformation, Integration, Stakeholders, and Ecosystems",
-      "doi": "10.24191/jikm.v15i2.6740",
-      "year": 2025,
-      "authors": [
-        "Abdul Qadeer"
-      ],
-      "venue": "Journal of Information & Knowledge Management",
-      "source_urls": {
-        "Semantic Scholar": "https://www.semanticscholar.org/paper/4ad687cf58e8ed9df64d8a5e82c0ec061b817a36"
-      },
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "cites": [
-        "kim-yeo-jain-2024"
-      ],
-      "cites_titles": [
-        "An Economic Framework for Creating AI-Augmented Solutions Across Countries Over Time"
-      ]
-    },
-    {
       "title": "AI and Cultural Innovations in South Korea",
       "doi": "10.63680/za465gfyvb86h5g5",
       "year": 2025,
@@ -1257,23 +1209,35 @@
   ],
   "citation_geography": {
     "enabled": true,
-    "total_unique_citing_works": 20,
-    "mapped_citing_works": 14,
-    "works_with_institution": 14,
-    "countries_count": 10,
-    "institutions_count": 19,
+    "total_unique_citing_works": 19,
+    "mapped_citing_works": 19,
+    "works_with_institution": 18,
+    "countries_count": 12,
+    "institutions_count": 26,
     "countries": [
       {
         "code": "CN",
-        "citing_works": 6
+        "citing_works": 7
+      },
+      {
+        "code": "ID",
+        "citing_works": 3
       },
       {
         "code": "PK",
         "citing_works": 2
       },
       {
-        "code": "ID",
+        "code": "KR",
         "citing_works": 2
+      },
+      {
+        "code": "US",
+        "citing_works": 2
+      },
+      {
+        "code": "IN",
+        "citing_works": 1
       },
       {
         "code": "MY",
@@ -1284,7 +1248,7 @@
         "citing_works": 1
       },
       {
-        "code": "KR",
+        "code": "DE",
         "citing_works": 1
       },
       {
@@ -1293,10 +1257,6 @@
       },
       {
         "code": "RO",
-        "citing_works": 1
-      },
-      {
-        "code": "US",
         "citing_works": 1
       },
       {
@@ -1314,6 +1274,39 @@
         "city": "Lahore",
         "region": "Punjab",
         "country": "Pakistan",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:mit-world-peace-university",
+        "name": "MIT World Peace University",
+        "country_code": "IN",
+        "latitude": 18.5182017,
+        "longitude": 73.8152712,
+        "city": "Pune",
+        "region": "Maharashtra",
+        "country": "India",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:seowon-university",
+        "name": "Seowon University",
+        "country_code": "KR",
+        "latitude": 36.62471,
+        "longitude": 127.48235,
+        "city": "Cheongju",
+        "region": "Chungcheongbuk-do",
+        "country": "South Korea",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:dongguk-university",
+        "name": "Dongguk University",
+        "country_code": "KR",
+        "latitude": 37.55827,
+        "longitude": 127.00068,
+        "city": "Seoul",
+        "region": "Seoul",
+        "country": "South Korea",
         "citing_works": 1
       },
       {
@@ -1347,6 +1340,61 @@
         "city": "Porto",
         "region": "",
         "country": "Portugal",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:universitas-duta-bangsa-surakarta",
+        "name": "Universitas Duta Bangsa Surakarta",
+        "country_code": "ID",
+        "latitude": -7.578158,
+        "longitude": 110.8092,
+        "city": "Surakarta",
+        "region": "Central Java",
+        "country": "Indonesia",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:university-of-bamberg",
+        "name": "University of Bamberg",
+        "country_code": "DE",
+        "latitude": 49.89389,
+        "longitude": 10.88667,
+        "city": "Bamberg",
+        "region": "Bavaria",
+        "country": "Germany",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:capital-university-of-economics-and-business",
+        "name": "Capital University of Economics and Business",
+        "country_code": "CN",
+        "latitude": 39.84059,
+        "longitude": 116.31048,
+        "city": "Beijing",
+        "region": "Beijing",
+        "country": "China",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:university-of-scranton",
+        "name": "University of Scranton",
+        "country_code": "US",
+        "latitude": 41.40536,
+        "longitude": -75.65825,
+        "city": "Scranton",
+        "region": "Pennsylvania",
+        "country": "United States",
+        "citing_works": 1
+      },
+      {
+        "id": "manual:guangzhou-xinhua-university",
+        "name": "Guangzhou Xinhua University",
+        "country_code": "CN",
+        "latitude": 23.194746,
+        "longitude": 113.383183,
+        "city": "Guangzhou",
+        "region": "Guangdong",
+        "country": "China",
         "citing_works": 1
       },
       {
@@ -1482,17 +1530,6 @@
         "citing_works": 1
       },
       {
-        "id": "I1308893265",
-        "name": "Shaheed Benazir Bhutto University",
-        "country_code": "PK",
-        "latitude": 24.8608,
-        "longitude": 67.0104,
-        "city": "Karachi",
-        "region": "Sindh",
-        "country": "Pakistan",
-        "citing_works": 1
-      },
-      {
         "id": "I4210096641",
         "name": "Universitas Esa Unggul",
         "country_code": "ID",
@@ -1515,18 +1552,19 @@
         "citing_works": 1
       }
     ],
-    "note": "Geography is derived primarily from OpenAlex work-level author affiliation metadata. When automatic work-level metadata are unavailable, a verified manual geography override may be used if the citing work's institutional affiliation can be confirmed from a reliable source. A single citing work may contribute to more than one country when its authors report affiliations in multiple countries."
+    "note": "Geography is derived primarily from OpenAlex work-level author affiliation metadata. When automatic metadata are unavailable, a verified manual geography override may be used for confirmed institutional or country-level affiliation information. A single citing work may contribute to more than one institution or country when its authors report multiple affiliations."
   },
   "review_queue": [],
   "warnings": [
-    "lee-lee-shin-kim-hicss-2026-minitrack: Semantic Scholar citation paging stopped: HTTP 429: https://api.semanticscholar.org/graph/v1/paper/9a3eb4af118cb8181ed720e10f6ed8eb23b58061/citations?fields=title,year,authors,venue,url,externalIds,publicationDate,citationCount&offset=0&limit=1000",
     "kim-kim-shin-dsi-2025: No DOI or Semantic Scholar paper ID",
     "kim-kim-shin-dsi-2025: No DOI for OpenCitations",
     "yun-shin-kim-kim-kmr-2025: Semantic Scholar lookup failed: 404: https://api.semanticscholar.org/graph/v1/paper/DOI:10.15813/kmr.2025.26.1.001?fields=title,year,authors,venue,url,externalIds,citationCount,publicationDate",
     "lee-kim-shin-you-sais-2025: No DOI or Semantic Scholar paper ID",
     "lee-kim-shin-you-sais-2025: No DOI for OpenCitations",
+    "kim-yeo-jain-2024: Semantic Scholar citation paging stopped: HTTP 429: https://api.semanticscholar.org/graph/v1/paper/1c96ce1c832f54168888dac8d442286f1c2c4d23/citations?fields=title,year,authors,venue,url,externalIds,publicationDate,citationCount&offset=0&limit=1000",
     "lee-kim-shin-amcis-2024-emr: No DOI or Semantic Scholar paper ID",
     "lee-kim-shin-amcis-2024-emr: No DOI for OpenCitations",
+    "lee-kim-shin-hicss-2023-emr: Semantic Scholar citation paging stopped: HTTP 429: https://api.semanticscholar.org/graph/v1/paper/e0d38f2f0201f86a953c86cbbad4d92e2ad54828/citations?fields=title,year,authors,venue,url,externalIds,publicationDate,citationCount&offset=0&limit=1000",
     "kim-koo-kim-im-icis-2026-ai-evaluates: No DOI or Semantic Scholar paper ID",
     "kim-koo-kim-im-icis-2026-ai-evaluates: No DOI for OpenCitations"
   ],
