@@ -1,6 +1,6 @@
 {
   "setup_required": false,
-  "updated_at": "2026-12-05T03:58:58.200141+00:00",
+  "updated_at": "2026-12-05T04:21:10.902647+00:00",
   "researcher": {
     "name": "Jin Sik Kim",
     "title": "Assistant Professor of Management Science & Information Systems",
@@ -17,7 +17,7 @@
     ]
   },
   "metrics": {
-    "verified_publications": 11,
+    "verified_publications": 12,
     "unique_citing_works": 19,
     "citation_links": 19,
     "curated_h_index": 3,
@@ -27,7 +27,7 @@
     "Google Scholar": 14,
     "Institutional Repository": 1,
     "OpenCitations": 4,
-    "ResearchGate": 9,
+    "ResearchGate": 10,
     "Semantic Scholar": 5
   },
   "citations_by_year": [
@@ -48,6 +48,12 @@
     {
       "key": "kim-lee-shin-sneha-2026",
       "title": "Beyond adoption: data-driven insights into how EMR implementation sequences shape hospital outcomes",
+      "authors": [
+        "Jin Sik Kim",
+        "Joonghee Lee",
+        "Soo Il Shin",
+        "Sweta Sneha"
+      ],
       "aliases": [],
       "year": 2026,
       "date": "2026-01-26",
@@ -66,6 +72,12 @@
     {
       "key": "lee-lee-shin-kim-hicss-2026-minitrack",
       "title": "Introduction to the Minitrack on Impacts and Challenges in Engaging AI and Digital Humans: Human-Technology Collaboration",
+      "authors": [
+        "Joonghee Lee",
+        "One-Ki Daniel Lee",
+        "Soo Il Shin",
+        "Jin Sik Kim"
+      ],
       "aliases": [],
       "year": 2026,
       "date": "2026-01-06",
@@ -82,6 +94,11 @@
     {
       "key": "kim-kim-shin-dsi-2025",
       "title": "The Impact of Immersive Digital Technology on Tacit Knowledge Transfer and Task Values",
+      "authors": [
+        "Jin Sik Kim",
+        "Joo Baek Kim",
+        "Soo Il Shin"
+      ],
       "aliases": [],
       "year": 2025,
       "date": "2025-11-23",
@@ -98,6 +115,12 @@
     {
       "key": "lee-shin-kim-lee-hicss-2025-minitrack",
       "title": "Introduction to the Minitrack on Engaging Artificial Intelligence and Digital Humans in the Entertainment Industry",
+      "authors": [
+        "One-Ki Daniel Lee",
+        "Soo Il Shin",
+        "Jin Sik Kim",
+        "Joonghee Lee"
+      ],
       "aliases": [],
       "year": 2025,
       "date": "2025-01-07",
@@ -159,6 +182,12 @@
     {
       "key": "yun-shin-kim-kim-kmr-2025",
       "title": "The Evolution of Smart Factories and the Metaverse for Innovative Value Creation in the Era of Industry 5.0",
+      "authors": [
+        "Haejung Yun",
+        "Soo Il Shin",
+        "Joo Baek Kim",
+        "Jin Sik Kim"
+      ],
       "aliases": [
         "인더스트리 5.0 시대, 혁신적 가치 창출을 위한 스마트 팩토리와 메타버스의 진화"
       ],
@@ -210,6 +239,12 @@
     {
       "key": "lee-kim-shin-you-sais-2025",
       "title": "The Impact of AI-Human Collaboration Models on Creativity: A Study on Search Processes and Decision-Making Dynamics",
+      "authors": [
+        "Joonghee Lee",
+        "Jin Sik Kim",
+        "Soo Il Shin",
+        "Sangseok You"
+      ],
       "aliases": [],
       "year": 2025,
       "venue": "SAIS 2025 Proceedings",
@@ -249,6 +284,13 @@
     {
       "key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
       "title": "What Do You Feel about an AI Singer Created by Generative AI? Exploring Sentiment about an AI Singer from a Dual Realism Perspective",
+      "authors": [
+        "Soo Il Shin",
+        "Jin Sik Kim",
+        "Joo Baek Kim",
+        "One-Ki Daniel Lee",
+        "Haejung Yun"
+      ],
       "aliases": [],
       "year": 2025,
       "date": "2025-01-07",
@@ -270,13 +312,15 @@
           ],
           "venue": "Revista Lusófona de Estudos Culturais e Comunicacionais (NAUS)",
           "sources": [
-            "Google Scholar"
+            "Google Scholar",
+            "ResearchGate"
           ],
           "source_urls": {
-            "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s7YAnvEAAAAJ&sortby=pubdate&citation_for_view=s7YAnvEAAAAJ:ZOYfmFL0FrgC"
+            "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s7YAnvEAAAAJ&sortby=pubdate&citation_for_view=s7YAnvEAAAAJ:ZOYfmFL0FrgC",
+            "ResearchGate": "https://www.researchgate.net/publication/418838075_Humana_boneca_ou_ciborgue_Humana_apesar_de_tudo_Criacao_musical-artistica_nos_limites_da_pos-humanidade_e_do_feminismo_maquinico"
           },
           "manual_verified": true,
-          "record_count_before_merge": 1,
+          "record_count_before_merge": 2,
           "target_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
           "relation_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer||doi:10.29073/naus.v9i2.1271"
         },
@@ -327,6 +371,12 @@
     {
       "key": "shin-kim-negash-saeed-hicss-2025-blockchain",
       "title": "Does an Organization's Performance Matter in Adopting Blockchain Technology? Examining the Impact of Task-Technology Fit and Trade-Off Effect among TOE Factors on Performance Outcome",
+      "authors": [
+        "Soo Il Shin",
+        "Jin Sik Kim",
+        "Solomon Negash",
+        "Khawaja Saeed"
+      ],
       "aliases": [],
       "year": 2025,
       "date": "2025-01-07",
@@ -460,6 +510,11 @@
     {
       "key": "kim-yeo-jain-2024",
       "title": "An Economic Framework for Creating AI-Augmented Solutions Across Countries Over Time",
+      "authors": [
+        "Jin Sik Kim",
+        "Jinsoo Yeo",
+        "Hemant Jain"
+      ],
       "aliases": [],
       "year": 2024,
       "date": "2024-06-24",
@@ -612,6 +667,11 @@
     {
       "key": "lee-kim-shin-amcis-2024-emr",
       "title": "Sequential Adoption and Co-Adoption of Package Technologies: Electronic Medical Record and Hospital Performance",
+      "authors": [
+        "Joonghee Lee",
+        "Jin Sik Kim",
+        "Soo Il Shin"
+      ],
       "aliases": [],
       "year": 2024,
       "date": "2024-08-16",
@@ -627,6 +687,11 @@
     {
       "key": "lee-kim-shin-hicss-2023-emr",
       "title": "Does the Electronic Medical Record (EMR) Adoption Matter? Exploring Patterns of EMR Implementation and its Impact on Hospital Performance",
+      "authors": [
+        "Joonghee Lee",
+        "Jin Sik Kim",
+        "Soo Il Shin"
+      ],
       "aliases": [],
       "year": 2023,
       "date": "2023-01-03",
@@ -659,6 +724,27 @@
           "relation_key": "lee-kim-shin-hicss-2023-emr||doi:10.24002/ijis.v5i2.6833"
         }
       ]
+    },
+    {
+      "key": "kim-koo-kim-im-icis-2026-ai-evaluates",
+      "title": "When AI Evaluates: Emotional Pathways to Willingness to Pay",
+      "authors": [
+        "Jin Sik Kim",
+        "Thomas K. B. Koo",
+        "Seong Dae Kim",
+        "Subin Im"
+      ],
+      "aliases": [],
+      "year": 2026,
+      "venue": "ICIS 2026 Proceedings",
+      "issue": "19",
+      "doi": "",
+      "record_url": "https://aisel.aisnet.org/icis2026/user_engage/user_engage/19/",
+      "category": "Conference Paper",
+      "s2_id": "",
+      "enabled": true,
+      "curated_citation_count": 0,
+      "citations": []
     }
   ],
   "recent_citations": [
@@ -746,10 +832,12 @@
       ],
       "venue": "Revista Lusófona de Estudos Culturais e Comunicacionais (NAUS)",
       "source_urls": {
-        "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s7YAnvEAAAAJ&sortby=pubdate&citation_for_view=s7YAnvEAAAAJ:ZOYfmFL0FrgC"
+        "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=s7YAnvEAAAAJ&sortby=pubdate&citation_for_view=s7YAnvEAAAAJ:ZOYfmFL0FrgC",
+        "ResearchGate": "https://www.researchgate.net/publication/418838075_Humana_boneca_ou_ciborgue_Humana_apesar_de_tudo_Criacao_musical-artistica_nos_limites_da_pos-humanidade_e_do_feminismo_maquinico"
       },
       "sources": [
-        "Google Scholar"
+        "Google Scholar",
+        "ResearchGate"
       ],
       "cites": [
         "shin-kim-kim-lee-yun-hicss-2025-ai-singer"
@@ -1379,7 +1467,9 @@
     "lee-kim-shin-you-sais-2025: No DOI or Semantic Scholar paper ID",
     "lee-kim-shin-you-sais-2025: No DOI for OpenCitations",
     "lee-kim-shin-amcis-2024-emr: No DOI or Semantic Scholar paper ID",
-    "lee-kim-shin-amcis-2024-emr: No DOI for OpenCitations"
+    "lee-kim-shin-amcis-2024-emr: No DOI for OpenCitations",
+    "kim-koo-kim-im-icis-2026-ai-evaluates: No DOI or Semantic Scholar paper ID",
+    "kim-koo-kim-im-icis-2026-ai-evaluates: No DOI for OpenCitations"
   ],
   "method_note": "The publication portfolio is manually verified. Citation records are combined across manual Google Scholar and ResearchGate imports plus automated Semantic Scholar and OpenCitations retrieval. Exact DOI matches are deduplicated. Records without DOI are automatically merged only when normalized title and year match conservatively. Fuzzy possible duplicates are not merged and are sent to the review queue. Curated h-index is calculated from unique citing-paper relationships in this local cross-source database and is not a Google Scholar, Scopus, Web of Science, Semantic Scholar, or ResearchGate h-index."
 }
