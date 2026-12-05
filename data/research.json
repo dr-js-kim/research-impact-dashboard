@@ -1,6 +1,6 @@
 {
   "setup_required": false,
-  "updated_at": "2026-09-21T19:37:06.686971+00:00",
+  "updated_at": "2026-12-05T03:34:56.324895+00:00",
   "researcher": {
     "name": "Jin Sik Kim",
     "title": "Assistant Professor of Management Science & Information Systems",
@@ -18,17 +18,17 @@
   },
   "metrics": {
     "verified_publications": 11,
-    "unique_citing_works": 18,
-    "citation_links": 18,
+    "unique_citing_works": 19,
+    "citation_links": 20,
     "curated_h_index": 3,
     "curated_i10_index": 0
   },
   "source_counts": {
-    "Google Scholar": 13,
+    "Google Scholar": 14,
     "Institutional Repository": 1,
     "OpenCitations": 4,
     "ResearchGate": 9,
-    "Semantic Scholar": 3
+    "Semantic Scholar": 5
   },
   "citations_by_year": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "year": 2026,
-      "citations": 6
+      "citations": 8
     }
   ],
   "publications": [
@@ -108,8 +108,31 @@
       "category": "Minitrack Introduction",
       "s2_id": "",
       "enabled": true,
-      "curated_citation_count": 1,
+      "curated_citation_count": 2,
       "citations": [
+        {
+          "title": "Do Virtual Faces Lead to Real Purchases? Investigating AI Anthropomorphism & Its Impact on Purchase Intention",
+          "doi": "10.63544/jbii.v5i10.254",
+          "year": 2026,
+          "authors": [
+            "H. Butt",
+            "Maha Gul",
+            "Umme Rehma",
+            "Rukhba Ather Zia",
+            "Asma Nisar"
+          ],
+          "venue": "Journal of Business Insight and Innovation",
+          "sources": [
+            "Semantic Scholar"
+          ],
+          "source_urls": {
+            "Semantic Scholar": "https://www.semanticscholar.org/paper/6e58634a91fbab33c31412f031e1cc3539276e0c"
+          },
+          "manual_verified": false,
+          "record_count_before_merge": 1,
+          "target_key": "lee-shin-kim-lee-hicss-2025-minitrack",
+          "relation_key": "lee-shin-kim-lee-hicss-2025-minitrack||doi:10.63544/jbii.v5i10.254"
+        },
         {
           "title": "AI and Cultural Innovations in South Korea",
           "doi": "10.63680/za465gfyvb86h5g5",
@@ -234,7 +257,7 @@
       "category": "Conference Paper",
       "s2_id": "",
       "enabled": true,
-      "curated_citation_count": 3,
+      "curated_citation_count": 4,
       "citations": [
         {
           "title": "Humana, boneca ou ciborgue? Humana, apesar de tudo: Criação musical-artística nos limites da pós-humanidade e do feminismo maquínico",
@@ -254,6 +277,29 @@
           "record_count_before_merge": 1,
           "target_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
           "relation_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer||doi:10.29073/naus.v9i2.1271"
+        },
+        {
+          "title": "Do Virtual Faces Lead To Real Purchases? Investigating AI Anthropomorphism & its Impact on Purchase Intention",
+          "doi": "10.63544/jbii.v5i10.254",
+          "year": 2026,
+          "authors": [
+            "Humna Hamad Butt",
+            "Maha Gul",
+            "Umme Rehma",
+            "Rukhba Ather Zia",
+            "Asma Nisar"
+          ],
+          "venue": "Journal of Business Insight and Innovation",
+          "sources": [
+            "Google Scholar"
+          ],
+          "source_urls": {
+            "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG="
+          },
+          "manual_verified": true,
+          "record_count_before_merge": 1,
+          "target_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer",
+          "relation_key": "shin-kim-kim-lee-yun-hicss-2025-ai-singer||doi:10.63544/jbii.v5i10.254"
         },
         {
           "title": "Sentiment Analysis of Fans Toward Brand Merchandise Releases Using Support Vector Machine (SVM)",
@@ -525,15 +571,17 @@
           "sources": [
             "Google Scholar",
             "OpenCitations",
-            "ResearchGate"
+            "ResearchGate",
+            "Semantic Scholar"
           ],
           "source_urls": {
             "Google Scholar": "https://scholar.google.com/scholar?q=The+Impact+of+Artificial+Intelligence+on+the+Transformation+of+Organizations%3A+Effects+on+Innovation%2C+Knowledge+Transfer+and+Global+Competitiveness",
             "ResearchGate": "https://www.researchgate.net/publication/394275135_The_Impact_of_Artificial_Intelligence_on_the_Transformation_of_Organizations_Effects_on_Innovation_Knowledge_Transfer_and_Global_Competitiveness",
+            "Semantic Scholar": "https://www.semanticscholar.org/paper/57434b492321ed7688a5ad5625e77d9b531ba487",
             "OpenCitations": "https://doi.org/10.2478/picbe-2025-0343"
           },
           "manual_verified": true,
-          "record_count_before_merge": 3,
+          "record_count_before_merge": 4,
           "target_key": "kim-yeo-jain-2024",
           "relation_key": "kim-yeo-jain-2024||doi:10.2478/picbe-2025-0343"
         },
@@ -732,6 +780,35 @@
       ]
     },
     {
+      "title": "Do Virtual Faces Lead to Real Purchases? Investigating AI Anthropomorphism & Its Impact on Purchase Intention",
+      "doi": "10.63544/jbii.v5i10.254",
+      "year": 2026,
+      "authors": [
+        "H. Butt",
+        "Maha Gul",
+        "Umme Rehma",
+        "Rukhba Ather Zia",
+        "Asma Nisar"
+      ],
+      "venue": "Journal of Business Insight and Innovation",
+      "source_urls": {
+        "Semantic Scholar": "https://www.semanticscholar.org/paper/6e58634a91fbab33c31412f031e1cc3539276e0c",
+        "Google Scholar": "https://scholar.google.com/scholar?hl=en&as_sdt=0%2C22&q=Do+Virtual+Faces+Lead+To+Real+Purchases%3F+Investigating+AI+Anthropomorphism+%26+its+Impact+on+Purchase+Intention&btnG="
+      },
+      "sources": [
+        "Google Scholar",
+        "Semantic Scholar"
+      ],
+      "cites": [
+        "lee-shin-kim-lee-hicss-2025-minitrack",
+        "shin-kim-kim-lee-yun-hicss-2025-ai-singer"
+      ],
+      "cites_titles": [
+        "Introduction to the Minitrack on Engaging Artificial Intelligence and Digital Humans in the Entertainment Industry",
+        "What Do You Feel about an AI Singer Created by Generative AI? Exploring Sentiment about an AI Singer from a Dual Realism Perspective"
+      ]
+    },
+    {
       "title": "Balancing opportunity and risk: Perceived benefits, concerns and blockchain adoption intention among MSEs",
       "doi": "10.1016/j.techsoc.2026.103369",
       "year": 2026,
@@ -836,12 +913,14 @@
       "source_urls": {
         "Google Scholar": "https://scholar.google.com/scholar?q=The+Impact+of+Artificial+Intelligence+on+the+Transformation+of+Organizations%3A+Effects+on+Innovation%2C+Knowledge+Transfer+and+Global+Competitiveness",
         "ResearchGate": "https://www.researchgate.net/publication/394275135_The_Impact_of_Artificial_Intelligence_on_the_Transformation_of_Organizations_Effects_on_Innovation_Knowledge_Transfer_and_Global_Competitiveness",
+        "Semantic Scholar": "https://www.semanticscholar.org/paper/57434b492321ed7688a5ad5625e77d9b531ba487",
         "OpenCitations": "https://doi.org/10.2478/picbe-2025-0343"
       },
       "sources": [
         "Google Scholar",
         "OpenCitations",
-        "ResearchGate"
+        "ResearchGate",
+        "Semantic Scholar"
       ],
       "cites": [
         "kim-yeo-jain-2024"
@@ -1066,15 +1145,19 @@
   ],
   "citation_geography": {
     "enabled": true,
-    "total_unique_citing_works": 18,
-    "mapped_citing_works": 12,
-    "works_with_institution": 12,
+    "total_unique_citing_works": 19,
+    "mapped_citing_works": 13,
+    "works_with_institution": 13,
     "countries_count": 10,
-    "institutions_count": 17,
+    "institutions_count": 18,
     "countries": [
       {
         "code": "CN",
         "citing_works": 6
+      },
+      {
+        "code": "PK",
+        "citing_works": 2
       },
       {
         "code": "MY",
@@ -1105,15 +1188,22 @@
         "citing_works": 1
       },
       {
-        "code": "PK",
-        "citing_works": 1
-      },
-      {
         "code": "SA",
         "citing_works": 1
       }
     ],
     "institutions": [
+      {
+        "id": "I148520331",
+        "name": "Kinnaird College for Women University",
+        "country_code": "PK",
+        "latitude": 31.558000564575195,
+        "longitude": 74.3507080078125,
+        "city": "Lahore",
+        "region": "Punjab",
+        "country": "Pakistan",
+        "citing_works": 1
+      },
       {
         "id": "I11662577",
         "name": "Monash University Malaysia",
