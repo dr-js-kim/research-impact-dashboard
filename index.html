@@ -163,8 +163,8 @@ footer{margin-top:26px;color:var(--muted);font-size:11px;padding:0 4px}
     <div class="geoLayout">
       <div id="citationMap"></div>
       <div class="geoSide">
-        <h3>Top countries</h3>
-        <div id="topCountries"><div class="loading">Loading…</div></div>
+        <h3>Top countries by institutions</h3>
+        <div class="mini" style="margin-bottom:5px">Unique institutions represented in each country.</div><div id="topCountries"><div class="loading">Loading…</div></div>
       </div>
     </div>
     <div id="geoNote" class="geoNote"></div>
@@ -290,9 +290,17 @@ footer{margin-top:26px;color:var(--muted);font-size:11px;padding:0 4px}
     $("geoCoverage").textContent=total?`Geography coverage: ${mapped}/${total} citing works`:"";
     $("geoNote").textContent=(g.note||"")+(total&&mapped<total?` Geography was unavailable for ${total-mapped} citing work${total-mapped===1?"":"s"}.`:"");
 
-    const countries=(g.countries||[]).slice(0,8);
+    const countries=(g.countries||[])
+      .slice()
+      .sort((a,b)=>(Number(b.institutions||0)-Number(a.institutions||0)) ||
+                    (Number(b.citing_works||0)-Number(a.citing_works||0)) ||
+                    String(a.code||"").localeCompare(String(b.code||"")))
+      .slice(0,8);
     $("topCountries").innerHTML=countries.length?countries.map(c=>`
-      <div class="countryRow"><span>${esc(countryName(c.code)||c.code)}</span><b>${fmt.format(c.citing_works||0)}</b></div>
+      <div class="countryRow">
+        <span>${esc(countryName(c.code)||c.code)}</span>
+        <b>${fmt.format(c.institutions||0)} institution${Number(c.institutions||0)===1?"":"s"}</b>
+      </div>
     `).join(""):'<div class="empty">No country-level affiliation data available yet.</div>';
 
     const institutions=(g.institutions||[]).filter(x=>
